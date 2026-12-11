@@ -1,0 +1,25 @@
+{{/* Hero for the Nexus homepage: what the Nexus is, and the address to join with. Shown by list.html when the section sets `address:`. */}}
+<section class="mc-panel mc-panel-grass relative overflow-hidden mb-8">
+  <h1 class="border-b-4 border-line"><img src="{{ "images/nexus/banner.webp" | relURL }}" alt="Slabserver Nexus" width="1600" height="633" class="w-full h-auto block pixelated"></h1>
+  <div class="px-7 pt-6 pb-8 sm:px-9">
+  <span class="pixel-label text-pixel-label text-on-grass-dim">Version 1.0 · Out now</span>
+  <p class="text-on-grass text-[16px] mt-2 max-w-[600px] leading-[1.65]">{{ .Description }}</p>
+  <div class="flex flex-wrap items-center gap-3 mt-5">
+    <button type="button" id="nexus-copy" data-address="{{ .Params.address }}" class="mc-btn mc-btn-gold w-full justify-center py-3 sm:w-auto sm:text-pixel-title sm:px-4">{{ partial "mc-icon.html" "ender-pearl" }}<span id="nexus-copy-label">{{ .Params.address }}</span></button>
+    {{ with site.GetPage "/nexus/patch-notes" }}<a href="{{ .RelPermalink }}" class="mc-btn mc-btn-dark w-full justify-center py-3 sm:w-auto sm:text-pixel-title sm:px-4">{{ partial "mc-icon.html" "writable-book" }}Patch notes</a>{{ end }}
+  </div>
+  <p class="text-on-grass-dim text-sm mt-3">Click the address to copy it, then add it as a server in Minecraft.</p>
+  </div>
+</section>
+<script>
+(function () {
+  var button = document.getElementById('nexus-copy');
+  var label = document.getElementById('nexus-copy-label');
+  button.addEventListener('click', function () {
+    navigator.clipboard.writeText(button.dataset.address).then(function () {
+      label.textContent = 'Copied!';
+      setTimeout(function () { label.textContent = button.dataset.address; }, 1500);
+    });
+  });
+})();
+</script>

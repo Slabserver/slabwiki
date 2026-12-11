@@ -14,7 +14,7 @@ infobox:
 ---
 **Decked Out: Slab Edition** is a dungeon-crawling, artifact-collecting game inspired by TangoTek's Decked Out on Hermitcraft. It was first built for the [Crossover event](https://slabserver.org/transparency/january-2024/#the-medium-stuff), where other communities played it, and now lives on the Nexus.
 
-In survival, Decked Out is effectively singleplayer: you have to wait for the current player to finish their run, then another 5 minutes for dropped items to despawn. The Slab Edition gives every run its own copy of the dungeon, so lots of people can play at once.
+In [survival](/survival/season-3/decked-out/), Decked Out is effectively singleplayer: you have to wait for the current player to finish their run, then another 5 minutes for dropped items to despawn. The Slab Edition gives every run its own copy of the dungeon, so lots of people can play at once.
 
 > **Everything inside the dungeon is vanilla.** It plays exactly like the survival version. Command blocks only smooth over a few quirks so it works with the plugins.
 

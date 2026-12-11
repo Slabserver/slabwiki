@@ -214,7 +214,7 @@ Same conversion. Four days became **about an hour.** Though it did use the entir
 
 [The passage](/survival/season-4/the-passage/) gave a lot of problems due to the world height and custom biome. I couldn't multithread it without changing the clone process but the world is much smaller so I did it single threaded.
 
-The slabbed world got added to the [Nexus server](https://slabserver.org/documentation/nexus/) afterwards, so if you want to go walk around the Great Slabbening yourself, it's still there.
+The slabbed world got added to the [Spectator Servers](/nexus/spectator-servers/) on the [Nexus](/nexus/) afterwards, so if you want to go walk around the Great Slabbening yourself, it's still there.
 
 When it released I forgot to turn off firetick, which is bad when Netherrack gets converted to mangrove slabs.
 

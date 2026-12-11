@@ -44,4 +44,4 @@ Season 4 started with a boarder of 4K blocks on each extreme of the world. Outpo
 
 It was redesigned by {{< playerhead "Tonacane" >}}.
 
-*Etho Plays Minecraft - Episode 106* was the episode where the iconic creeper face was made. That landmark now stands as the portal slabbers use to access the resource world from the Ice Outpost.
+*Etho Plays Minecraft - Episode 106* was the episode where the iconic creeper face was made. That landmark now stands as the portal slabbers use to access the resource world from the Ice Outpost. You can see the original in [Etho LP World](/nexus/etho-lp-world/).

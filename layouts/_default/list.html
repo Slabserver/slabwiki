@@ -9,7 +9,11 @@
   {{ range hugo.Data.categories.categories }}{{ if eq .slug $.Data.Term }}{{ $headerIcon = .icon }}{{ end }}{{ end }}
   {{ with .Parent }}{{ $backHref = .RelPermalink }}{{ $backLabel = printf "All %s" .LinkTitle }}{{ end }}
   {{ end }}
+  {{ if .Params.address }}
+  {{ partial "nexus-hero.html" . }}
+  {{ else }}
   {{ partial "page-header.html" (dict "title" .Title "description" .Description "icon" $headerIcon "backHref" $backHref "backLabel" $backLabel) }}
+  {{ end }}
   {{ if hasPrefix .Title "Season" }}{{ partial "season-stats.html" . }}{{ end }}
   {{ with .Content }}<div class="prose mb-6">{{ . }}</div>{{ end }}
 

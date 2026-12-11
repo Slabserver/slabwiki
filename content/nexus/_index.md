@@ -2,12 +2,13 @@
 title: Nexus
 weight: 2
 icon: ender-pearl
-description: 'The Slabserver Nexus - a hub of minigames and event servers players hop into from the network.'
+description: 'The Slabserver Nexus - a hub of minigames and archive worlds you hop into from one lobby.'
+address: nexus.slabserver.org
+infobox:
+  image: '/images/nexus/cover.jpg'
 cascade:
   server: Nexus
 ---
-Nexus is Slabserver's games hub: a cluster of purpose-built minigames and
-event servers you jump into from the network. Unlike Survival there are no
-seasons here - each game is its own standing world with its own guide. Pick a
-game below to read how it works.
+The Nexus is Slabserver's hub. Read more about the bigger picture on [the main site](https://slabserver.org/documentation/nexus/). See the [patch notes](/nexus/patch-notes/) for what's changed. Updates and discussion live in the #nexus channel on the [Slabserver Discord](https://slabserver.org/discord).
 
+Pick a server below to read how it works.

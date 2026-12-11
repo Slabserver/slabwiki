@@ -9,7 +9,7 @@ infobox:
   Designers: 'maketues'
   Status: 'Live'
 ---
-**Hurtin' Slabbers** is a parkour platformer made by maketues. It started life as a survival build on Slab. The Nexus version keeps the game exactly as it was, but adds instancing, protected blocks and a proper save system, so your progress carries over between sessions.
+**Hurtin' Slabbers** is a parkour platformer made by maketues. It started life as a survival build on Slab. The Nexus version keeps the game exactly as it was, but adds instancing (the same system as [Decked Out](/nexus/decked-out/)), protected blocks and a proper save system, so your progress carries over between sessions.
 
 ## The Game
 

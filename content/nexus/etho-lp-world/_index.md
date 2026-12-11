@@ -13,7 +13,7 @@ The **Etho LP World** server lets you explore Etho's Let's Play world at any poi
 
 {{< compare before="/images/articles/etho-lp-ep364.jpg" after="/images/articles/etho-lp-now.jpg" alt="The same spot in Ep 364 and in the present day" >}}
 
-Thank you to https://ethoslab.world/ for archiving the worlds and making this possible.
+Thank you to https://ethoslab.world/ for archiving the worlds and making this possible. For Slab's own past worlds, see the [Spectator Servers](/nexus/spectator-servers/).
 
 ## How It Works
 

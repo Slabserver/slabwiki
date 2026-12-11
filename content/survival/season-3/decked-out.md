@@ -11,6 +11,8 @@ infobox:
 ---
 ## What is Decked Out?
 
+You can still play it, with no queue, as [Decked Out: Slab Edition](/nexus/decked-out/) on the Nexus.
+
 Decked Out is inspired by the game of the same name created by TangoTek on the HermitCraft server.
 
 In Decked Out, players enter a custom dungeon filled with ravagers and need to deliver a compass to its destination. While in the dungeon, players can pursue various other goals, such as soul flames, loot chests, lore books, and more.

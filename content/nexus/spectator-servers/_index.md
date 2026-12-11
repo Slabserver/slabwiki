@@ -15,9 +15,9 @@ The **Spectator Servers** are a read-only archive of Slab's past worlds. Join, f
 These worlds are currently in the archive:
 
 * Season 1
-* Season 2
-* Season 3
-* 2026 April Fools
+* [Season 2](/survival/season-2/)
+* [Season 3](/survival/season-3/)
+* [2026 April Fools](/survival/season-4/april-fools-2026/)
 
 ## How It Works
 
@@ -32,5 +32,7 @@ When you join, you get a menu item in your inventory. Use it to pick a world and
 ## Getting Around
 
 Use the menu item to switch dimensions or jump to preset locations. Otherwise, fly anywhere you like within a world.
+
+Want to go further back? [Etho LP World](/nexus/etho-lp-world/) does the same for Etho's Let's Play world, episode by episode.
 
 See [Technical details](technical-details/) for the plugin list and implementation notes.

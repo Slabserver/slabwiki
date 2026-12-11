@@ -35,5 +35,5 @@ description: "Plugins and implementation notes for the Nexus Hurtin' Slabbers se
 ## Notes
 
 - The Nether and End are disabled.
-- Instancing is handled by MythicDungeons, the same system used in Decked Out. Each session gets a fresh world copy. When the last player leaves, the instance is deleted.
+- Instancing is handled by MythicDungeons, the same system used in [Decked Out](/nexus/decked-out/technical-details/). Each session gets a fresh world copy. When the last player leaves, the instance is deleted.
 - Saves use level cards that Parkour hands out when you leave a level. They're physical items the player keeps between sessions.
