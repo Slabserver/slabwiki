@@ -10,7 +10,7 @@ description: 'Plugins and implementation notes for the Nexus spectator servers.'
 |---|---|
 | ViewOnly | Blocks all block placement and breaking across all worlds. |
 | NoClip | Custom plugin. Lets players move through blocks. |
-| [F3NPerm](https://www.spigotmc.org/resources/f3nperm.105142/) | Controls access to the F3+N gamemode switch. Keeps players in the correct mode. |
+| [F3F4Perms](https://modrinth.com/plugin/f3f4perms) | Lets players use F3+N and F3+F4 to switch between survival and spectator. Creative stays blocked. |
 | [DeluxeMenus](https://www.spigotmc.org/resources/deluxemenus.11734/) | Powers the in-hand navigation menu for world selection and teleportation. |
 | [ItemJoin](https://www.spigotmc.org/resources/itemjoin.12276/) | Gives players the menu item on join and world switch. |
 | LecternRead | Allows players to read lectern books without taking them. |
@@ -28,6 +28,7 @@ description: 'Plugins and implementation notes for the Nexus spectator servers.'
 | Plugin | Purpose |
 |---|---|
 | [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Required by DeluxeMenus. |
+| [packetevents](https://modrinth.com/plugin/packetevents) | Required by F3F4Perms. |
 | [WorldEdit](https://dev.bukkit.org/projects/worldedit) | Available for admin use. |
 
 ## Notes
